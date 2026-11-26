@@ -2,5 +2,5 @@
 
 int main()
 {
-    std::cout << "Atharv hello";
+std::cout << "Atharv hello";
 }
